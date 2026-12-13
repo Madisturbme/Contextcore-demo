@@ -1,0 +1,157 @@
+{
+  "name": "Example Roofing Co",
+  "notice": "Demo project with a made-up company. Please do not type personal details.",
+  "categories": {
+    "Emergency": {
+      "keywords": [
+        "emergency",
+        "urgent",
+        "24-hour",
+        "24 hour",
+        "immediately",
+        "right away",
+        "tonight",
+        "as soon as possible",
+        "send someone",
+        "come out now"
+      ],
+      "also": [
+        "Services"
+      ]
+    },
+    "Warranty": {
+      "keywords": [
+        "warranty",
+        "guarantee",
+        "10-year",
+        "10 year"
+      ],
+      "also": []
+    },
+    "Pricing": {
+      "keywords": [
+        "price",
+        "pricing",
+        "cost",
+        "how much",
+        "charge",
+        "fee",
+        "quote",
+        "quotation",
+        "estimate",
+        "free",
+        "expensive"
+      ],
+      "also": [
+        "Services"
+      ]
+    },
+    "Services": {
+      "keywords": [
+        "repair",
+        "replace",
+        "inspect",
+        "check my roof",
+        "leak",
+        "damage",
+        "fix",
+        "roofing service",
+        "rain",
+        "ceiling"
+      ],
+      "also": []
+    },
+    "Company": {
+      "keywords": [
+        "where",
+        "located",
+        "location",
+        "address",
+        "based"
+      ],
+      "also": []
+    },
+    "Customers": {
+      "keywords": [
+        "customer",
+        "homeowner",
+        "commercial",
+        "business",
+        "property owner"
+      ],
+      "also": []
+    }
+  },
+  "records": [
+    {
+      "id": "C001",
+      "category": "Company",
+      "content": "Example Roofing Co is located in Manchester, United Kingdom.",
+      "status": "Verified",
+      "examples": [
+        "Where are you based?"
+      ]
+    },
+    {
+      "id": "C002",
+      "category": "Services",
+      "content": "Example Roofing Co provides roof repairs, roof replacement and roof inspections. The company can help customers who need their roofs fixed, have leaking roofs, damaged roofs, broken roof sections or general roofing repairs. Customers can contact Example Roofing Co for assistance with roof problems and roof repair services.",
+      "status": "Verified",
+      "examples": [
+        "I need a new roof.",
+        "Do you do roof replacement?",
+        "Can you check the condition of my roof?",
+        "Do you repair roofs?"
+      ]
+    },
+    {
+      "id": "C003",
+      "category": "Customers",
+      "content": "Example Roofing Co serves homeowners and commercial property owners. Example Roofing Co works with commercial customers, including owners of commercial buildings, as well as private homeowners.",
+      "status": "Verified",
+      "examples": [
+        "Do you work with businesses?"
+      ]
+    },
+    {
+      "id": "C004",
+      "category": "Emergency",
+      "content": "Example Roofing Co has not confirmed whether it offers emergency roofing services, emergency roof repairs, 24-hour emergency roofing or urgent roof repair services. Emergency service availability is unconfirmed. Customers must contact a company representative to confirm whether emergency roofing services are available.",
+      "status": "Unconfirmed",
+      "examples": [
+        "Do you offer emergency repairs?"
+      ]
+    },
+    {
+      "id": "C005",
+      "category": "Pricing",
+      "content": "Example Roofing Co has not confirmed its roof repair prices or quotation rates. The company does not have approved pricing information for fixing a roof, repairing a leaking roof, repairing a damaged roof or replacing a roof. Customers asking how much it costs to repair a roof, the cost of fixing a leaking roof, the price of roof repairs, the cost of repairing roof damage, a roof repair estimate, a roofing quote or a quotation for roof replacement must contact a company representative to confirm the price. No specific repair cost or quotation amount has been approved or confirmed.",
+      "status": "Unconfirmed",
+      "examples": [
+        "What is the price of roof repairs?",
+        "How much do you charge?"
+      ]
+    },
+    {
+      "id": "C006",
+      "category": "Warranty",
+      "content": "Example Roofing Co has no approved or confirmed warranty information available. The company profile does not confirm whether Example Roofing Co offers a warranty, including a 10-year warranty. Customers must contact a company representative to confirm warranty availability and terms.",
+      "status": "Unconfirmed",
+      "examples": [
+        "Do you offer a warranty?"
+      ]
+    },
+    {
+      "id": "C007",
+      "category": "Services",
+      "content": "Example Roofing Co provides roof repair services. Customers can contact Example Roofing Co for help with leaking roofs, roof leaks, water leaking into the house, water leaking into my house through the roof, rainwater entering the house through a damaged roof, rainwater entering the house, water coming through the ceiling, water dripping from the roof, damaged roofs, broken roof sections and general roofing problems. Example Roofing Co can assist customers who need someone to repair or fix a leaking or damaged roof.",
+      "status": "Verified",
+      "examples": [
+        "My roof is leaking.",
+        "Water is dripping into my house from the roof.",
+        "My ceiling is wet because of a roof problem.",
+        "My roof is damaged and needs fixing."
+      ]
+    }
+  ]
+}
